@@ -7,6 +7,8 @@
 
 ## Directory structure
 
+The fold standards and outputs are stored on [Zenodo](XXX). It contains the following directories/files:
+
 ```
 MapReader_Data_SIGSPATIAL_2022
 ├── README
