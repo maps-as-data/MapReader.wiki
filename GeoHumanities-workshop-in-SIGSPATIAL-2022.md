@@ -2,8 +2,8 @@
 
 ## Introduction
 
-MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
-Zenodo link for gold standards and outputs: XXX
+- MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
+- Zenodo link for gold standards and outputs: XXX
 
 ## Directory structure
 
@@ -41,12 +41,12 @@ MapReader_Data_SIGSPATIAL_2022
         └── six_inch4paper.json
 ```
 
-Annotations
+## Annotations
 
 Describe each column:
 Lat: center latitude of a patch
 
-Outputs
+## Outputs
 
 Here, we provide the outputs in CSV format. These are the inference outputs from MapReader. To download the map images, we use tileserver, and you can use MapReader to retrieve them.
 
@@ -56,25 +56,21 @@ Refer to one of the notebooks for a tutorial on downloading and patchifying the 
 
 Describe each column:
 
-Credits and re-use terms 
-Digitized maps
+## Credits and re-use terms 
+
+### Digitized maps
 
 MapReader can retrieve maps from NLS (National Library of Scotland) via webservers. For all the digitized maps (retrieved or locally stored), please note the re-use terms:
 
 Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
 
-Metadata
+### Metadata
 
 We have provided some metadata files in on MapReader’s GitHub page (https://github.com/Living-with-machines/MapReader/tree/main/mapreader/persistent_data). For all these file, please note the re-use terms:
 
 Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
-Acknowledgements
+
+## Acknowledgements
 
 This work was supported by Living with Machines (AHRC grant AH/S01179X/1) and The Alan Turing Institute (EPSRC grant EP/N510129/1). 
 Living with Machines, funded by the UK Research and Innovation (UKRI) Strategic Priority Fund, is a multidisciplinary collaboration delivered by the Arts and Humanities Research Council (AHRC), with The Alan Turing Institute, the British Library and the Universities of Cambridge, East Anglia, Exeter, and Queen Mary University of London.
-
-## Data creators
-
-
-
-
