@@ -1,5 +1,3 @@
-# MapReader: gold standard and outputs for that paper in GeoHumanities workshop in SIGSPATIAL 2022
-
 ## Introduction
 
 MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
