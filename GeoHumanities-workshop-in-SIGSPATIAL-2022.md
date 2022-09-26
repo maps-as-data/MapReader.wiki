@@ -67,7 +67,42 @@ slice_meters_100_100/train/patch-1716-3960-1848-4092-#map_101439245.png#.PNG,0
 - `label`: label assigned to each patch by an annotator.
     - Labels: 0: no [building or railspace]; 1: railspace; 2: building; and 3: railspace and [non railspace] building.
 
-## Outputs
+## outputs
+
+The `outputs` directory is as follows:
+
+```
+└── outputs
+    ├── label_01_03
+    │   ├── pred_01_03_all.csv
+    │   ├── pred_01_03_keep_01_0250.csv
+    │   ├── pred_01_03_keep_05_0500.csv
+    │   └── pred_01_03_keep_10_1000.csv
+    ├── label_02
+    │   ├── pred_02_all.csv
+    │   ├── pred_02_keep_01_0250.csv
+    │   ├── pred_02_keep_05_0500.csv
+    │   └── pred_02_keep_10_1000.csv
+    ├── patches_all.csv
+    ├── percentage
+    │   └── pred_02_keep_1_250_01_03_keep_1_250_percentage.csv
+    └── resources
+        ├── StopsGB4paper.csv
+        └── six_inch4paper.json
+```
+
+Starting with:
+
+```
+    ├── label_01_03
+    │   ├── pred_01_03_all.csv
+```
+
+```
+,center_lon,center_lat,pred,conf,mean_pixel_RGB,std_pixel_RGB,mean_pixel_A,image_id,parent_id,pub_date,url,x,y,z,opening_year_quicks,closing_year_quicks,dist2quicks
+0,-0.4011055106547341,52.61260776720805,1,0.9898980855941772,0.8450341820716858,0.1668068021535873,1.0,patch-3014-0-3151-137-#map_100890251.png#.PNG,map_100890251.png,1902,https://maps.nls.uk/view/100890251,3880925.8529841416,-27169.29919979412,5044483.051365171,1867,1929,1121.9150481268305
+1,-0.399645312864389,52.61260776720805,1,0.9999995231628418,0.823089599609375,0.1925655305385589,1.0,patch-3151-0-3288-137-#map_100890251.png#.PNG,map_100890251.png,1902,https://maps.nls.uk/view/100890251,3880926.544140446,-27070.392789791513,5044483.051365171,1867,1929,1113.0714735200893
+```
 
 Here, we provide the outputs in CSV format. These are the inference outputs from MapReader. To download the map images, we use tileserver, and you can use MapReader to retrieve them.
 
