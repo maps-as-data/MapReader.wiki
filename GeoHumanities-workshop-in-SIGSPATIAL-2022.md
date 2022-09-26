@@ -100,6 +100,8 @@ Starting with:
 
 The file `patches_all.csv` has the following columns:
 
+⚠️ this file contains the results for 30,490,411 patches used in the MapReader paper.
+
 ```
 center_lat,center_lon,pred
 52.61260776720805,-0.4332298620423274,0
@@ -112,8 +114,6 @@ in which:
 - **center_lon**: longitude of the patch center
 - **center_lat**: latitude of the patch center
 - **pred**: predicted label for the patch
-
-⚠️ : this file has the results for 30,490,411 patches used in the MapReader paper.
 
 ---
 
@@ -176,8 +176,52 @@ Next, these files:
 
 Are the same as the files described above for `label_01_03` except for label 02 (i.e., building).
 
+---
 
+We have added one file in `outputs/percentage`:
 
+```
+└── outputs
+    ├── percentage
+    │   └── pred_02_keep_1_250_01_03_keep_1_250_percentage.csv
+```
+
+This file has the following columns:
+
+```
+,center_lon,center_lat,pred,conf,mean_pixel_RGB,std_pixel_RGB,mean_pixel_A,image_id,parent_id,pub_date,url,x,y,z,dist2rail,dist2quicks,dist2quicks_km,dist2rail_km,dist2rail_minus_station,dist2quicks_km_quantized,dist2rail_km_quantized,dist2rail_minus_station_quantized,perc_neigh_rails,perc_neigh_builds,harmonic_mean_rail_build
+0,-0.4040259062354244,52.61260776720805,2,0.9999010562896729,0.8095282316207886,0.1955385357141494,1.0,patch-2740-0-2877-137-#map_100890251.png#.PNG,map_100890251.png,1902,https://maps.nls.uk/view/100890251,3880924.4631095687,-27367.11196679585,5044483.051365171,197.8176497186437,1164.8640633870857,1.1648640633870857,0.1978176497186437,0.9670464136684418,1.0,0.0,0.5,7.198443579766536,4.669260700389105,5.664349046373668
+1,-0.4054861040257695,52.61171342293056,2,0.9999876022338868,0.8741853833198547,0.1160899400711059,1.0,patch-2603-137-2740-274-#map_100890251.png#.PNG,map_100890251.png,1902,https://maps.nls.uk/view/100890251,3881002.836728637,-27466.57793328472,5044422.621073416,296.73252022623865,1290.9640259717814,1.2909640259717814,0.2967325202262386,0.9942315057455428,1.0,0.0,0.5,7.050092764378478,4.452690166975881,5.45813633371237
+...
+```
+
+in which:
+
+- **center_lon**: longitude of the patch center
+- **center_lat**: latitude of the patch center
+- **pred**: predicted label for the patch
+- **conf**: model confidence
+- **mean_pixel_RGB**: mean pixel intensities, using all three channels
+- **std_pixel_RGB**: standard deviations of pixel intensities, using all three channels
+- **mean_pixel_A**: mean pixel intensities of alpha channel
+- **image_id**: patch ID
+- **parent_id**: ID of the map sheet from which the patch was extracted
+- **pub_date**: publication date of the map sheet from which the patch was extracted
+- **url**: URL of the map sheet from which the patch was extracted
+- **x, y, z**: to compute distances (using k-d tree)
+- **dist2rail**: distance to the closest railspace patch (i.e., the patch that is classified as 1: railspace or 3: railspace and [non railspace] building)
+- **dist2quicks**: distance to the closest StopsGB in meters.
+- **dist2quicks_km**: distance to the closest StopsGB in km.
+- **dist2rail_km**: similar to **dist2rail** except in km.
+- **dist2rail_minus_station**: | dist2rail_km - dist2quicks_km |
+- **dist2quicks_km_quantized**: discrete version of **dist2quicks_km**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., \infty)
+- **dist2rail_km_quantized**: XXX
+- **dist2rail_minus_station_quantized**: XXX
+- **perc_neigh_rails**: XXX
+- **perc_neigh_builds**: XXX
+- **harmonic_mean_rail_build**: XXX
+
+dist2quicks,dist2quicks_km,dist2rail_km,dist2rail_minus_station,dist2quicks_km_quantized,dist2rail_km_quantized,dist2rail_minus_station_quantized,perc_neigh_rails,perc_neigh_builds,harmonic_mean_rail_build
 
 Here, we provide the outputs in CSV format. These are the inference outputs from MapReader. To download the map images, we use tileserver, and you can use MapReader to retrieve them.
 
