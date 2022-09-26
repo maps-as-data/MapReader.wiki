@@ -52,6 +52,34 @@ MapReader_Data_SIGSPATIAL_2022
 
 ## annotations
 
+The `annotations` directory is as follows:
+
+```
+├── annotations
+│   ├── maps
+│   │   ├── map_100942121.png
+│   │   ├── ...
+│   │   └── map_99383316.png
+│   ├── slice_meters_100_100
+│   │   ├── test
+│   │   │   ├── patch-...PNG
+│   │   │   ├── ...
+│   │   │   └── patch-...PNG
+│   │   ├── train
+│   │   │   ├── patch-...PNG
+│   │   │   ├── ...
+│   │   │   └── patch-...PNG
+│   │   └── val
+│   │       ├── patch-...PNG
+│   │       ├── ...
+│   │       └── patch-...PNG
+│   ├── test.csv
+│   ├── train.csv
+│   └── valid.csv
+```
+
+### annotations/train.csv, valid.csv and test.csv
+
 In `MapReader_Data_SIGSPATIAL_2022/annotations` directory, there are three CSV files, namely `train.csv`, `valid.csv` and `test.csv`. These files have two columns:
 
 ```
@@ -61,11 +89,46 @@ slice_meters_100_100/train/patch-1716-3960-1848-4092-#map_101439245.png#.PNG,0
 ...
 ```
 
+in which:
+
 - `image_id`: path to each labelled patch. For example in `slice_meters_100_100/train/patch-1390-3892-1529-4031-#map_101590193.png#.PNG`:
-    - `slice_meters_100_100/train`: directory where the patch is stored.
-    - `patch-1390-3892-1529-4031-#map_101590193.png#.PNG` has two parts itself: `patch-1390-3892-1529-4031` is the patch name which is extracted from `map_101590193.png` map sheet.
+    - `slice_meters_100_100/train`: directory where the patch is stored. (in this example, it is a patch used for training)
+    - `patch-1390-3892-1529-4031-#map_101590193.png#.PNG` has two parts itself: `patch-1390-3892-1529-4031` is the patch ID, and the patch itself is extracted from `map_101590193.png` map sheet.
 - `label`: label assigned to each patch by an annotator.
     - Labels: 0: no [building or railspace]; 1: railspace; 2: building; and 3: railspace and [non railspace] building.
+
+### annotations/slice_meters_100_100
+
+Patches used for training, validation, and test in PNG format.
+
+```
+├── annotations
+│   ├── slice_meters_100_100
+│   │   ├── test
+│   │   │   ├── patch-...PNG
+│   │   │   ├── ...
+│   │   │   └── patch-...PNG
+│   │   ├── train
+│   │   │   ├── patch-...PNG
+│   │   │   ├── ...
+│   │   │   └── patch-...PNG
+│   │   └── val
+│   │       ├── patch-...PNG
+│   │       ├── ...
+│   │       └── patch-...PNG
+```
+
+### annotations/maps
+
+Map sheets retrieved from NLS (National Library of Scotland) via webservers. These maps were later sliced into patches which can be found in `annotations/slice_meters_100_100`.
+
+```
+├── annotations
+│   ├── maps
+│   │   ├── map_100942121.png
+│   │   ├── ...
+│   │   └── map_99383316.png
+```
 
 ## outputs
 
