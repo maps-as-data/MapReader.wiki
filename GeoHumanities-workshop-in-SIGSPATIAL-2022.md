@@ -1,9 +1,12 @@
-MapReader: gold standard and outputs for that paper in GeoHumanities workshop in SIGSPATIAL 2022
+# MapReader: gold standard and outputs for that paper in GeoHumanities workshop in SIGSPATIAL 2022
 
-Introduction
+## Introduction
 
 MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
-Directory structure
+
+## Directory structure
+
+```
 MapReader_Data_SIGSPATIAL_2022
 ├── annotations
 │   ├── maps
@@ -62,7 +65,7 @@ MapReader_Data_SIGSPATIAL_2022
         ├── StopsGB4paper.csv
         ├── analyze_outputs.ipynb
         └── six_inch4paper.json
-
+```
 
 Annotations
 
