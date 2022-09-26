@@ -1,4 +1,4 @@
-## Introduction
+## Introduction
 
 MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
 
