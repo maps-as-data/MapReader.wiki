@@ -94,11 +94,41 @@ The `outputs` directory is as follows:
 Starting with:
 
 ```
-    ├── label_01_03
-    │   ├── pred_01_03_all.csv
+└── outputs
+    ├── patches_all.csv
 ```
 
-It has the following columns:
+The file `patches_all.csv` has the following columns:
+
+```
+center_lat,center_lon,pred
+52.61260776720805,-0.4332298620423274,0
+52.61260776720805,-0.4317696642519822,0
+...
+```
+
+in which:
+
+- **center_lon**: longitude of the patch center
+- **center_lat**: latitude of the patch center
+- **pred**: predicted label for the patch
+
+⚠️ : this file has the results for 30,490,411 patches used in the MapReader paper.
+
+---
+
+Next, we look at:
+
+```
+└── outputs
+    ├── label_01_03
+    │   ├── pred_01_03_all.csv
+    │   ├── pred_01_03_keep_01_0250.csv
+    │   ├── pred_01_03_keep_05_0500.csv
+    │   └── pred_01_03_keep_10_1000.csv
+```
+
+The file `pred_01_03_all.csv` contains the following columns:
 
 ```
 ,center_lon,center_lat,pred,conf,mean_pixel_RGB,std_pixel_RGB,mean_pixel_A,image_id,parent_id,pub_date,url,x,y,z,opening_year_quicks,closing_year_quicks,dist2quicks
@@ -107,21 +137,46 @@ It has the following columns:
 ...
 ```
 
-- **center_lon**: center longitude of the patch
-- **center_lat**: center latitude of the patch
-- **pred**: predicted label for that patch
+- **center_lon**: longitude of the patch center
+- **center_lat**: latitude of the patch center
+- **pred**: predicted label for the patch
 - **conf**: model confidence
 - **mean_pixel_RGB**: mean pixel intensities, using all three channels
 - **std_pixel_RGB**: standard deviations of pixel intensities, using all three channels
 - **mean_pixel_A**: mean pixel intensities of alpha channel
 - **image_id**: patch ID
-- **parent_id**: ID of the map from which the patch was extracted
-- **pub_date**: publication date of the XXX
-- **url**: XXX
+- **parent_id**: ID of the map sheet from which the patch was extracted
+- **pub_date**: publication date of the map sheet from which the patch was extracted
+- **url**: URL of the map sheet from which the patch was extracted
 - **x, y, z**: to compute distances (using k-d tree)
-- **opening_year_quicks**: XXX
-- **closing_year_quicks**: XXX
-- **dist2quicks**: distance to XXX
+- **opening_year_quicks**: Date when the railway station first opened
+- **closing_year_quicks**: Date when the railway station last closed,
+- **dist2quicks**: distance to the closest StopsGB in meters.
+
+---
+
+The other files in `outputs/label_01_03` have the same columns as `pred_01_03_all.csv` (described above). The difference is:
+
+- `pred_01_03_all.csv`: all patches predicted as labels 1 (railspace) or 3 (railspace and [non railspace] building).
+- `pred_01_03_keep_01_0250.csv`: similar to `pred_01_03_all.csv` except that we removed those patches that had no other neighboring patches with the same label within a radius of 250 meters. Note 01 and 0250 in the name. 01 means one neighboring patch and 0250 means 250 meters.
+- `pred_01_03_keep_05_0500.csv`: similar to `pred_01_03_all.csv` except that we removed those patches that had less than five neighboring patches with the same label within a radius of 500 meters.
+- `pred_01_03_keep_10_1000.csv`: similar to `pred_01_03_all.csv` except that we removed those patches that had less than ten neighboring patches with the same label within a radius of 1000 meters.
+
+---
+
+Next, these files:
+
+```
+    ├── label_02
+    │   ├── pred_02_all.csv
+    │   ├── pred_02_keep_01_0250.csv
+    │   ├── pred_02_keep_05_0500.csv
+    │   └── pred_02_keep_10_1000.csv
+```
+
+Are the same as the files described above for `label_01_03` except for label 02 (i.e., building).
+
+
 
 
 Here, we provide the outputs in CSV format. These are the inference outputs from MapReader. To download the map images, we use tileserver, and you can use MapReader to retrieve them.
