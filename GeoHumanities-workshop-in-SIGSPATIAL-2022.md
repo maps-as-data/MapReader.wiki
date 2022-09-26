@@ -107,21 +107,21 @@ It has the following columns:
 ...
 ```
 
-- center_lon: center longitude of the patch
-- center_lat: center latitude of the patch
-- pred: predicted label for that patch
-- conf: model confidence
-- mean_pixel_RGB: mean pixel intensities, using all three channels
-- std_pixel_RGB: standard deviations of pixel intensities, using all three channels
-- mean_pixel_A: mean pixel intensities of alpha channel
-- image_id: patch ID
-- parent_id: ID of the map from which the patch was extracted
-- pub_date: publication date of the XXX
-- url: XXX
-- x, y, z: to compute distances (using k-d tree)
-- opening_year_quicks: XXX
-- closing_year_quicks: XXX
-- dist2quicks: distance to XXX
+- **center_lon**: center longitude of the patch
+- **center_lat**: center latitude of the patch
+- **pred**: predicted label for that patch
+- **conf**: model confidence
+- **mean_pixel_RGB**: mean pixel intensities, using all three channels
+- **std_pixel_RGB**: standard deviations of pixel intensities, using all three channels
+- **mean_pixel_A**: mean pixel intensities of alpha channel
+- **image_id**: patch ID
+- **parent_id**: ID of the map from which the patch was extracted
+- **pub_date**: publication date of the XXX
+- **urlv: XXX
+- **x, y, z**: to compute distances (using k-d tree)
+- **opening_year_quicks**: XXX
+- **closing_year_quicks**: XXX
+- **dist2quicks**: distance to XXX
 
 
 Here, we provide the outputs in CSV format. These are the inference outputs from MapReader. To download the map images, we use tileserver, and you can use MapReader to retrieve them.
