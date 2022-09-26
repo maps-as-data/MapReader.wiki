@@ -214,7 +214,7 @@ in which:
 - **dist2quicks_km**: distance to the closest StopsGB in km.
 - **dist2rail_km**: similar to **dist2rail** except in km.
 - **dist2rail_minus_station**: | dist2rail_km - dist2quicks_km |
-- **dist2quicks_km_quantized**: discrete version of **dist2quicks_km**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., \infty)
+- **dist2quicks_km_quantized**: discrete version of **dist2quicks_km**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., \infty )
 - **dist2rail_km_quantized**: XXX
 - **dist2rail_minus_station_quantized**: XXX
 - **perc_neigh_rails**: XXX
