@@ -17,8 +17,17 @@ MapReader_Data_SIGSPATIAL_2022
 │   │   └── map_99383316.png
 │   ├── slice_meters_100_100
 │   │   ├── test
+│   │   │   ├── patch-...PNG
+│   │   │   ├── ...
+│   │   │   └── patch-...PNG
 │   │   ├── train
+│   │   │   ├── patch-...PNG
+│   │   │   ├── ...
+│   │   │   └── patch-...PNG
 │   │   └── val
+│   │       ├── patch-...PNG
+│   │       ├── ...
+│   │       └── patch-...PNG
 │   ├── test.csv
 │   ├── train.csv
 │   └── valid.csv
