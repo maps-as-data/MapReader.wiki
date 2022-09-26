@@ -1,42 +1,43 @@
-# Gold standard and outputs
+# Gold standards and outputs
 
 ## Introduction
 
 MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
+Zenodo link for gold standards and outputs: XXX
 
 ## Directory structure
 
 ```
 MapReader_Data_SIGSPATIAL_2022
+├── README
 ├── annotations
-│   ├── maps
-│   │   ├── map_100942121.png
-│   │   ├── ...
-│   │   └── map_99383316.png
-│   ├── slice_meters_100_100
-│   │   ├── test
-│   │   ├── train
-│   │   └── val
-│   ├── test.csv
-│   ├── train.csv
-│   └── valid.csv
+│   ├── maps
+│   │   ├── map_100942121.png
+│   │   ├── ...
+│   │   └── map_99383316.png
+│   ├── slice_meters_100_100
+│   │   ├── test
+│   │   ├── train
+│   │   └── val
+│   ├── test.csv
+│   ├── train.csv
+│   └── valid.csv
 └── outputs
     ├── label_01_03
-    │   ├── pred_01_03_all.csv
-    │   ├── pred_01_03_keep_01_0250.csv
-    │   ├── pred_01_03_keep_05_0500.csv
-    │   └── pred_01_03_keep_10_1000.csv
+    │   ├── pred_01_03_all.csv
+    │   ├── pred_01_03_keep_01_0250.csv
+    │   ├── pred_01_03_keep_05_0500.csv
+    │   └── pred_01_03_keep_10_1000.csv
     ├── label_02
-    │   ├── pred_02_all.csv
-    │   ├── pred_02_keep_01_0250.csv
-    │   ├── pred_02_keep_05_0500.csv
-    │   └── pred_02_keep_10_1000.csv
+    │   ├── pred_02_all.csv
+    │   ├── pred_02_keep_01_0250.csv
+    │   ├── pred_02_keep_05_0500.csv
+    │   └── pred_02_keep_10_1000.csv
     ├── patches_all.csv
     ├── percentage
-    │   └── pred_02_keep_1_250_01_03_keep_1_250_percentage.csv
+    │   └── pred_02_keep_1_250_01_03_keep_1_250_percentage.csv
     └── resources
         ├── StopsGB4paper.csv
-        ├── analyze_outputs.ipynb
         └── six_inch4paper.json
 ```
 
