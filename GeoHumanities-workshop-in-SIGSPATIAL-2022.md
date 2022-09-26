@@ -214,22 +214,12 @@ in which:
 - **dist2quicks_km**: distance to the closest StopsGB in km.
 - **dist2rail_km**: similar to **dist2rail** except in km.
 - **dist2rail_minus_station**: | dist2rail_km - dist2quicks_km |
-- **dist2quicks_km_quantized**: discrete version of **dist2quicks_km**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., \infty )
-- **dist2rail_km_quantized**: XXX
-- **dist2rail_minus_station_quantized**: XXX
-- **perc_neigh_rails**: XXX
-- **perc_neigh_builds**: XXX
-- **harmonic_mean_rail_build**: XXX
-
-dist2quicks,dist2quicks_km,dist2rail_km,dist2rail_minus_station,dist2quicks_km_quantized,dist2rail_km_quantized,dist2rail_minus_station_quantized,perc_neigh_rails,perc_neigh_builds,harmonic_mean_rail_build
-
-Here, we provide the outputs in CSV format. These are the inference outputs from MapReader. To download the map images, we use tileserver, and you can use MapReader to retrieve them.
-
-The metadata for each map is provided in this addressXXX.
-
-Refer to one of the notebooks for a tutorial on downloading and patchifying the images.
-
-Describe each column:
+- **dist2quicks_km_quantized**: discrete version of **dist2quicks_km**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., inf).
+- **dist2rail_km_quantized**: discrete version of **dist2rail_km**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., inf).
+- **dist2rail_minus_station_quantized**: discrete version of **dist2rail_minus_station**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., inf).
+- **perc_neigh_rails**: what is the percentage of neighboring patches predicted as rail (labels 01 and 03).
+- **perc_neigh_builds**: what is the percentage of neighboring patches predicted as building (label 02).
+- **harmonic_mean_rail_build**: Harmonic mean of *perc_neigh_rails* and **perc_neigh_builds**.
 
 ## Credits and re-use terms 
 
