@@ -62,10 +62,10 @@ slice_meters_100_100/train/patch-1716-3960-1848-4092-#map_101439245.png#.PNG,0
 ```
 
 - `image_id`: path to each labelled patch. For example in `slice_meters_100_100/train/patch-1390-3892-1529-4031-#map_101590193.png#.PNG`:
-    - `slice_meters_100_100/train`: 
-    - `patch-1390-3892-1529-4031-#map_101590193.png#.PNG` has two parts itself: `patch-1390-3892-1529-4031` is a patch extracted from `map_101590193.png` map sheet.
+    - `slice_meters_100_100/train`: directory where the patch is stored.
+    - `patch-1390-3892-1529-4031-#map_101590193.png#.PNG` has two parts itself: `patch-1390-3892-1529-4031` is the patch name which is extracted from `map_101590193.png` map sheet.
 - `label`: label assigned to each patch by an annotator.
-    - 0: no [building or railspace]; 1: railspace; 2: building; and 3: railspace and [non railspace] building.
+    - Labels: 0: no [building or railspace]; 1: railspace; 2: building; and 3: railspace and [non railspace] building.
 
 ## Outputs
 
