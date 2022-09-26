@@ -117,7 +117,7 @@ It has the following columns:
 - **image_id**: patch ID
 - **parent_id**: ID of the map from which the patch was extracted
 - **pub_date**: publication date of the XXX
-- **urlv: XXX
+- **url**: XXX
 - **x, y, z**: to compute distances (using k-d tree)
 - **opening_year_quicks**: XXX
 - **closing_year_quicks**: XXX
