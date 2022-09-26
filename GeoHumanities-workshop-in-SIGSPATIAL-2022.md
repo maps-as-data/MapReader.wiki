@@ -91,6 +91,8 @@ The `outputs` directory is as follows:
         └── six_inch4paper.json
 ```
 
+### patches_all.csv
+
 Starting with:
 
 ```
@@ -115,7 +117,7 @@ in which:
 - **center_lat**: latitude of the patch center
 - **pred**: predicted label for the patch
 
----
+### label_01_03
 
 Next, we look at:
 
@@ -162,7 +164,7 @@ The other files in `outputs/label_01_03` have the same columns as `pred_01_03_al
 - `pred_01_03_keep_05_0500.csv`: similar to `pred_01_03_all.csv` except that we removed those patches that had less than five neighboring patches with the same label within a radius of 500 meters.
 - `pred_01_03_keep_10_1000.csv`: similar to `pred_01_03_all.csv` except that we removed those patches that had less than ten neighboring patches with the same label within a radius of 1000 meters.
 
----
+### label_02
 
 Next, these files:
 
@@ -176,7 +178,7 @@ Next, these files:
 
 Are the same as the files described above for `label_01_03` except for label 02 (i.e., building).
 
----
+### percentage
 
 We have added one file in `outputs/percentage`:
 
