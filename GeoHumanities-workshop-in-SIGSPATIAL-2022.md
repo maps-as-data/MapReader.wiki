@@ -91,7 +91,7 @@ The `outputs` directory is as follows:
         └── six_inch4paper.json
 ```
 
-### patches_all.csv
+### outputs/patches_all.csv
 
 Starting with:
 
@@ -117,7 +117,7 @@ in which:
 - **center_lat**: latitude of the patch center
 - **pred**: predicted label for the patch
 
-### label_01_03
+### outputs/label_01_03
 
 Next, we look at:
 
@@ -164,7 +164,7 @@ The other files in `outputs/label_01_03` have the same columns as `pred_01_03_al
 - `pred_01_03_keep_05_0500.csv`: similar to `pred_01_03_all.csv` except that we removed those patches that had less than five neighboring patches with the same label within a radius of 500 meters.
 - `pred_01_03_keep_10_1000.csv`: similar to `pred_01_03_all.csv` except that we removed those patches that had less than ten neighboring patches with the same label within a radius of 1000 meters.
 
-### label_02
+### outputs/label_02
 
 Next, these files:
 
@@ -178,7 +178,7 @@ Next, these files:
 
 Are the same as the files described above for `label_01_03` except for label 02 (i.e., building).
 
-### percentage
+### outputs/percentage
 
 We have added one file in `outputs/percentage`:
 
@@ -222,6 +222,23 @@ in which:
 - **perc_neigh_rails**: what is the percentage of neighboring patches predicted as rail (labels 01 and 03).
 - **perc_neigh_builds**: what is the percentage of neighboring patches predicted as building (label 02).
 - **harmonic_mean_rail_build**: Harmonic mean of *perc_neigh_rails* and **perc_neigh_builds**.
+
+### outputs/resources
+
+Finally, we have the following files:
+
+```
+└── outputs
+    └── resources
+        ├── StopsGB4paper.csv
+        └── six_inch4paper.json
+```
+
+- `StopsGB4paper.csv`: this is a trimmed down version of StopsGB (see [this link](https://bl.iro.bl.uk/concern/datasets/0abea1b1-2a43-4422-ba84-39b354c8bb09?locale=en) for the complete dataset). We filtered the stations as follows:
+    - Keep those stations that their "ghost_entry" and "cross_ref" columns were set to False.
+    - "Opening" was NOT set to "unknown".
+    - The map sheet was surveyed when the station was operational (i.e., "opening_year_quicks" <= survey_date_of_map_sheet <= "closing_year_quicks").
+- `six_inch4paper.json`: similar to [metadata_OS_Six_Inch_GB_WFS_light.json](https://github.com/Living-with-machines/MapReader/blob/main/mapreader/persistent_data/metadata_OS_Six_Inch_GB_WFS_light.json) on MapReader's GitHub with some minor changes.
 
 ## Credits and re-use terms 
 
