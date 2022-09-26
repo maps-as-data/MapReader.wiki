@@ -50,10 +50,22 @@ MapReader_Data_SIGSPATIAL_2022
         └── six_inch4paper.json
 ```
 
-## Annotations
+## annotations
 
-Describe each column:
-Lat: center latitude of a patch
+In `MapReader_Data_SIGSPATIAL_2022/annotations` directory, there are three CSV files, namely `train.csv`, `valid.csv` and `test.csv`. These files have two columns:
+
+```
+image_id,label
+slice_meters_100_100/train/patch-1390-3892-1529-4031-#map_101590193.png#.PNG,0
+slice_meters_100_100/train/patch-1716-3960-1848-4092-#map_101439245.png#.PNG,0
+...
+```
+
+- `image_id`: path to each labelled patch. For example in `slice_meters_100_100/train/patch-1390-3892-1529-4031-#map_101590193.png#.PNG`:
+    - `slice_meters_100_100/train`: 
+    - `patch-1390-3892-1529-4031-#map_101590193.png#.PNG` has two parts itself: `patch-1390-3892-1529-4031` is a patch extracted from `map_101590193.png` map sheet.
+- `label`: label assigned to each patch by an annotator.
+    - 0: no [building or railspace]; 1: railspace; 2: building; and 3: railspace and [non railspace] building.
 
 ## Outputs
 
