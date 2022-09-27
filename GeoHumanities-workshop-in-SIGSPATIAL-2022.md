@@ -5,6 +5,8 @@
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
 - Zenodo link for gold standards and outputs: XXX
 
+Outputs from early experiments using MapReader to create datasets from historical map scans are documented here. Using maps provided by the National Library of Scotland (see re-use terms below) as inputs, the outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
+
 ## Directory structure
 
 The fold standards and outputs are stored on [Zenodo](XXX). It contains the following directories/files:
@@ -122,7 +124,7 @@ Patches used for training, validation, and test in PNG format.
 
 ### annotations/maps
 
-Map sheets retrieved from NLS (National Library of Scotland) via webservers. These maps were later sliced into patches which can be found in `annotations/slice_meters_100_100`.
+Map sheets retrieved from the National Library of Scotland via webservers. These maps were later sliced into patches which can be found in `annotations/slice_meters_100_100`.
 
 ```
 ├── annotations
@@ -220,6 +222,8 @@ The file `pred_01_03_all.csv` contains the following columns:
 - **closing_year_quicks**: Date when the railway station last closed,
 - **dist2quicks**: distance to the closest StopsGB in meters.
 
+NB: See `outputs/resources` below for description of the StopsGB (railway station) data.
+
 ---
 
 The other files in `outputs/label_01_03` have the same columns as `pred_01_03_all.csv` (described above). The difference is:
@@ -300,9 +304,9 @@ Finally, we have the following files:
 ```
 
 - `StopsGB4paper.csv`: this is a trimmed down version of StopsGB (see [this link](https://bl.iro.bl.uk/concern/datasets/0abea1b1-2a43-4422-ba84-39b354c8bb09?locale=en) for the complete dataset). We filtered the stations as follows:
-    - Keep those stations that their "ghost_entry" and "cross_ref" columns were set to False.
-    - "Opening" was NOT set to "unknown".
-    - The map sheet was surveyed when the station was operational (i.e., "opening_year_quicks" <= survey_date_of_map_sheet <= "closing_year_quicks").
+    - Keep only stations for which "ghost_entry" and "cross_ref" columns are "False". (These two fields help remove records in the StopsGB dataset that are not actually stations, but relics of the original publication formatting.)
+    - "Opening" was NOT "unknown".
+    - The map sheet was surveyed during a year when the station was operational (i.e., "opening_year_quicks" <= survey_date_of_map_sheet <= "closing_year_quicks").
 - `six_inch4paper.json`: similar to [metadata_OS_Six_Inch_GB_WFS_light.json](https://github.com/Living-with-machines/MapReader/blob/main/mapreader/persistent_data/metadata_OS_Six_Inch_GB_WFS_light.json) on MapReader's GitHub with some minor changes.
 
 ## Credits and re-use terms 
@@ -313,7 +317,7 @@ MapReader can retrieve maps from NLS (National Library of Scotland) via webserve
 
 Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
 
-### Metadata
+### Map Metadata
 
 We have provided some metadata files in on MapReader’s GitHub page (https://github.com/Living-with-machines/MapReader/tree/main/mapreader/persistent_data). For all these file, please note the re-use terms:
 
