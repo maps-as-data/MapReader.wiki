@@ -313,9 +313,11 @@ Finally, we have the following files:
 
 You can learn more about the StopsGB dataset and how it was created from this paper:
 
-```Mariona Coll Ardanuy, Kaspar Beelen, Jon Lawrence, Katherine McDonough, Federico Nanni, Joshua Rhodes, Giorgia Tolfo, and Daniel C.S. Wilson. "Station to Station: Linking and Enriching Historical British Railway Data." In Computational Humanities Research (CHR2021). 2021.
 ```
+Mariona Coll Ardanuy, Kaspar Beelen, Jon Lawrence, Katherine McDonough, Federico Nanni, Joshua Rhodes, Giorgia Tolfo, and Daniel C.S. Wilson. "Station to Station: Linking and Enriching Historical British Railway Data." In Computational Humanities Research (CHR2021). 2021.
 ```
+
+```bibtex
 @inproceedings{lwm-station-to-station-2021,
     title = "Station to Station: Linking and Enriching Historical British Railway Data",
     author = "Coll Ardanuy, Mariona and
