@@ -3,13 +3,13 @@
 ## Introduction
 
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
-- Zenodo link for gold standards and outputs: XXX
+- Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7116801
 
 Outputs from early experiments using MapReader to create datasets from historical map scans are documented here. Using maps provided by the National Library of Scotland (see re-use terms below) as inputs, the outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
 
 ## Directory structure
 
-The fold standards and outputs are stored on [Zenodo](XXX). It contains the following directories/files:
+The fold standards and outputs are stored on [Zenodo](https://doi.org/10.5281/zenodo.7116801). It contains the following directories/files:
 
 ```
 MapReader_Data_SIGSPATIAL_2022
