@@ -158,35 +158,9 @@ The `outputs` directory is as follows:
         └── six_inch4paper.json
 ```
 
-### outputs/patches_all.csv
-
-Starting with:
-
-```
-└── outputs
-    ├── patches_all.csv
-```
-
-The file `patches_all.csv` has the following columns:
-
-⚠️ this file contains the results for 30,490,411 patches used in the MapReader paper.
-
-```
-center_lat,center_lon,pred
-52.61260776720805,-0.4332298620423274,0
-52.61260776720805,-0.4317696642519822,0
-...
-```
-
-in which:
-
-- **center_lon**: longitude of the patch center
-- **center_lat**: latitude of the patch center
-- **pred**: predicted label for the patch
-
 ### outputs/label_01_03
 
-Next, we look at:
+Starting with:
 
 ```
 └── outputs
@@ -246,6 +220,34 @@ Next, these files:
 ```
 
 Are the same as the files described above for `label_01_03` except for label 02 (i.e., building).
+
+
+### outputs/patches_all.csv
+
+And last:
+
+```
+└── outputs
+    ├── patches_all.csv
+```
+
+The file `patches_all.csv` has the following columns:
+
+⚠️ this file contains the results for 30,490,411 patches used in the MapReader paper.
+
+```
+center_lat,center_lon,pred
+52.61260776720805,-0.4332298620423274,0
+52.61260776720805,-0.4317696642519822,0
+...
+```
+
+in which:
+
+- **center_lon**: longitude of the patch center
+- **center_lat**: latitude of the patch center
+- **pred**: predicted label for the patch
+
 
 ### outputs/percentage
 
@@ -308,6 +310,26 @@ Finally, we have the following files:
     - "Opening" was NOT "unknown".
     - The map sheet was surveyed during a year when the station was operational (i.e., "opening_year_quicks" <= survey_date_of_map_sheet <= "closing_year_quicks").
 - `six_inch4paper.json`: similar to [metadata_OS_Six_Inch_GB_WFS_light.json](https://github.com/Living-with-machines/MapReader/blob/main/mapreader/persistent_data/metadata_OS_Six_Inch_GB_WFS_light.json) on MapReader's GitHub with some minor changes.
+
+You can learn more about the StopsGB dataset and how it was created from this paper:
+
+```Mariona Coll Ardanuy, Kaspar Beelen, Jon Lawrence, Katherine McDonough, Federico Nanni, Joshua Rhodes, Giorgia Tolfo, and Daniel C.S. Wilson. "Station to Station: Linking and Enriching Historical British Railway Data." In Computational Humanities Research (CHR2021). 2021.
+```
+```
+@inproceedings{lwm-station-to-station-2021,
+    title = "Station to Station: Linking and Enriching Historical British Railway Data",
+    author = "Coll Ardanuy, Mariona and
+      Beelen, Kaspar and
+      Lawrence, Jon and
+      McDonough, Katherine and
+      Nanni, Federico and
+      Rhodes, Joshua and
+      Tolfo, Giorgia and
+      Wilson, Daniel CS",
+    booktitle = "Computational Humanities Research",
+    year = "2021",
+}
+```
 
 ## Credits and re-use terms 
 
