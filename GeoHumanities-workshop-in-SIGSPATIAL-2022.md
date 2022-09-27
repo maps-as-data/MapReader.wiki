@@ -5,7 +5,7 @@
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
 - Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7116801
 
-Outputs from early experiments using MapReader to create datasets from historical map scans are documented here. Using maps provided by the National Library of Scotland (see re-use terms below) as inputs, the outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
+Gold standard annotations and outputs from early experiments using MapReader to create datasets from historical map scans are documented here. Using maps provided by the National Library of Scotland (see re-use terms below) as inputs, the outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
 
 ## Directory structure
 
