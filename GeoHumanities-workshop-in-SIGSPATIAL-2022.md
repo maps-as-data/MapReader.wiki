@@ -188,9 +188,9 @@ The file `pred_01_03_all.csv` contains the following columns:
 - **std_pixel_RGB**: standard deviations of pixel intensities, using all three channels
 - **mean_pixel_A**: mean pixel intensities of alpha channel
 - **image_id**: patch ID
-- **parent_id**: ID of the map sheet from which the patch was extracted
-- **pub_date**: publication date of the map sheet from which the patch was extracted
-- **url**: URL of the map sheet from which the patch was extracted
+- **parent_id**: ID of the map sheet that the patch belongs to
+- **pub_date**: publication date of the map sheet that the patch belongs to
+- **url**: URL of the map sheet that the patch belongs to
 - **x, y, z**: to compute distances (using k-d tree)
 - **opening_year_quicks**: Date when the railway station first opened
 - **closing_year_quicks**: Date when the railway station last closed,
@@ -278,13 +278,13 @@ in which:
 - **std_pixel_RGB**: standard deviations of pixel intensities, using all three channels
 - **mean_pixel_A**: mean pixel intensities of alpha channel
 - **image_id**: patch ID
-- **parent_id**: ID of the map sheet from which the patch was extracted
-- **pub_date**: publication date of the map sheet from which the patch was extracted
-- **url**: URL of the map sheet from which the patch was extracted
+- **parent_id**: ID of the map sheet that the patch belongs to
+- **pub_date**: publication date of the map sheet that the patch belongs to
+- **url**: URL of the map sheet that the patch belongs to
 - **x, y, z**: to compute distances (using k-d tree)
 - **dist2rail**: distance to the closest railspace patch (i.e., the patch that is classified as 1: railspace or 3: railspace and [non railspace] building)
-- **dist2quicks**: distance to the closest StopsGB in meters.
-- **dist2quicks_km**: distance to the closest StopsGB in km.
+- **dist2quicks**: distance to the closest StopsGB station in meters.
+- **dist2quicks_km**: distance to the closest StopsGB station in km.
 - **dist2rail_km**: similar to **dist2rail** except in km.
 - **dist2rail_minus_station**: | dist2rail_km - dist2quicks_km |
 - **dist2quicks_km_quantized**: discrete version of **dist2quicks_km**, we used these intervals: [0. , 0.5), [0.5, 1.), [1., 1.5), ... , [4.5, 5.) and [5., inf).
@@ -305,7 +305,7 @@ Finally, we have the following files:
         └── six_inch4paper.json
 ```
 
-- `StopsGB4paper.csv`: this is a trimmed down version of StopsGB (see [this link](https://bl.iro.bl.uk/concern/datasets/0abea1b1-2a43-4422-ba84-39b354c8bb09?locale=en) for the complete dataset). We filtered the stations as follows:
+- `StopsGB4paper.csv`: this is a trimmed down version of StopsGB, a dataset documenting passenger railway stations in Great Britain (see [this link](https://bl.iro.bl.uk/concern/datasets/0abea1b1-2a43-4422-ba84-39b354c8bb09?locale=en) for the complete dataset). We filtered the stations as follows:
     - Keep only stations for which "ghost_entry" and "cross_ref" columns are "False". (These two fields help remove records in the StopsGB dataset that are not actually stations, but relics of the original publication formatting.)
     - "Opening" was NOT "unknown".
     - The map sheet was surveyed during a year when the station was operational (i.e., "opening_year_quicks" <= survey_date_of_map_sheet <= "closing_year_quicks").
@@ -334,6 +334,12 @@ Mariona Coll Ardanuy, Kaspar Beelen, Jon Lawrence, Katherine McDonough, Federico
 ```
 
 ## Credits and re-use terms 
+
+### MapReader outputs
+
+The files shared here (other than ```resources```) under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. 
+
+If you are interested in working with OS maps used to create these results, please also note the re-use terms of the original map images and metadata detailed below.
 
 ### Digitized maps
 
