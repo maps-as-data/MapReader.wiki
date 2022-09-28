@@ -11,13 +11,13 @@
 
 Here we share gold standard annotations and outputs from early experiments using MapReader. MapReader creates datasets for humanities research using historical map scans and metadata as inputs. 
 
-Using maps provided by the National Library of Scotland (see re-use terms below), these annotations and outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
+Using maps provided by the National Library of Scotland, these annotations and outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
 
-Data shared here is derived from maps printed in nineteenth-century Britain by the Ordnance Survey, Britain's state mapping agency. These maps cover England, Wales, and Scotland from about 1880 to 1914.
+Data shared here is derived from maps printed in nineteenth-century Britain by the Ordnance Survey, Britain's state mapping agency. These maps cover England, Wales, and Scotland from 1888 to 1913.
 
 ## Directory structure
 
-The fold standards and outputs are stored on [Zenodo](https://doi.org/10.5281/zenodo.7116801). It contains the following directories/files:
+The gold standards and outputs are stored on [Zenodo](https://doi.org/10.5281/zenodo.7116801). It contains the following directories/files:
 
 ```
 MapReader_Data_SIGSPATIAL_2022
@@ -92,7 +92,7 @@ The `annotations` directory is as follows:
 
 ### annotations/train.csv, valid.csv and test.csv
 
-In `MapReader_Data_SIGSPATIAL_2022/annotations` directory, there are three CSV files, namely `train.csv`, `valid.csv` and `test.csv`. These files have two columns:
+In the `MapReader_Data_SIGSPATIAL_2022/annotations` directory, there are three CSV files, namely `train.csv`, `valid.csv` and `test.csv`. These files have two columns:
 
 ```
 image_id,label
@@ -204,7 +204,7 @@ The file `pred_01_03_all.csv` contains the following columns:
 - **closing_year_quicks**: Date when the railway station last closed,
 - **dist2quicks**: distance to the closest StopsGB in meters.
 
-NB: See `outputs/resources` below for description of the StopsGB (railway station) data.
+NB: See `outputs/resources` below for description of the StopsGB (railway station) data and links to related publications.
 
 ---
 
@@ -302,6 +302,8 @@ in which:
 - **perc_neigh_builds**: what is the percentage of neighboring patches predicted as building (label 02).
 - **harmonic_mean_rail_build**: Harmonic mean of *perc_neigh_rails* and **perc_neigh_builds**.
 
+These additional `percentage` attributes shed light on the relationship between 'railspace' and stations, something we explore in further Living with Machines research.
+
 ### outputs/resources
 
 Finally, we have the following files:
@@ -317,7 +319,6 @@ Finally, we have the following files:
     - Keep only stations for which "ghost_entry" and "cross_ref" columns are "False". (These two fields help remove records in the StopsGB dataset that are not actually stations, but relics of the original publication formatting.)
     - "Opening" was NOT "unknown".
     - The map sheet was surveyed during a year when the station was operational (i.e., "opening_year_quicks" <= survey_date_of_map_sheet <= "closing_year_quicks").
-- `six_inch4paper.json`: similar to [metadata_OS_Six_Inch_GB_WFS_light.json](https://github.com/Living-with-machines/MapReader/blob/main/mapreader/persistent_data/metadata_OS_Six_Inch_GB_WFS_light.json) on MapReader's GitHub with some minor changes.
 
 You can learn more about the StopsGB dataset and how it was created from this paper:
 
@@ -340,6 +341,8 @@ Mariona Coll Ardanuy, Kaspar Beelen, Jon Lawrence, Katherine McDonough, Federico
     year = "2021",
 }
 ```
+
+- `six_inch4paper.json`: similar to [metadata_OS_Six_Inch_GB_WFS_light.json](https://github.com/Living-with-machines/MapReader/blob/main/mapreader/persistent_data/metadata_OS_Six_Inch_GB_WFS_light.json) on MapReader's GitHub with some minor changes.
 
 ## Dataset Creation
 
@@ -369,12 +372,27 @@ Kasra Hosseini, Katherine McDonough, Daniel van Strien, Olivia Vane, Daniel C S 
 }
 ```
 
+### Source Data
+
+#### Initial Data Access
+
+Data was accessed via the National Library of Scotland's Historical Maps API: https://maps.nls.uk/projects/subscription-api/
+
+The data shared here is derived from the six-inch to one mile sheets printed between 1888-1913: https://maps.nls.uk/projects/subscription-api/#gb6inch 
+
 ### Annotations and Outputs
 
 The annotations and output datasets collected here are related to experiments to identify the 'footprint' of rail infrastructure in the UK, a concept we call 'railspace'. We also created a dataset to identify buildings on the maps
 
 #### Annotation process
 
+Details of our annotation process
+
+#### Who are the annotators?
+
+Members of the Living with Machines research team contributed early annotations during the development of the MapReader platform: NAMES
+
+Data shared here was annotated by Kasra Hosseini, Katherine McDonough, XXX?
 
 ## Credits and re-use terms 
 
