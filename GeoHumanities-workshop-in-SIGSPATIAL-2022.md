@@ -1,11 +1,19 @@
 # Gold standards and outputs
 
-## Introduction
+## Dataset Description
 
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
 - Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7116801
+- Paper link
+- Contact: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk
 
-Gold standard annotations and outputs from early experiments using MapReader to create datasets from historical map scans are documented here. Using maps provided by the National Library of Scotland (see re-use terms below) as inputs, the outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
+### Dataset Summary
+
+This datGold standard annotations and outputs from early experiments using MapReader. MapReader creates datasets for humanities research using historical map scans and metadata as inputs. 
+
+Using maps provided by the National Library of Scotland (see re-use terms below), these annotations and outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
+
+Data shared here is derived from maps printed in nineteenth-century Britain by the Ordnance Survey, Britain's state mapping agency. These maps cover England, Wales, and Scotland from about 1880 to 1914.
 
 ## Directory structure
 
@@ -333,6 +341,37 @@ Mariona Coll Ardanuy, Kaspar Beelen, Jon Lawrence, Katherine McDonough, Federico
 }
 ```
 
+## Dataset Creation
+
+### Curation Rationale
+
+These annotations of map patches are part of a research project to develop humanistic methods for structuring visual information on digitized historical maps. Dividing thousands of nineteenth-century map sheets into 100m x 100m patches and labeling those patches with historically-meaningful concepts diverges from traditional methods for creating data from maps, both in terms of scale (the number of maps being examined), and of type (raster-style patches vs. pixel-level vector data). For more on the rationale for this approach, see the following paper:
+
+```bibtex
+@article{hosseini_maps_2021,
+	title = {Maps of a Nation? The Digitized Ordnance Survey for New Historical Research},
+	volume = {26},
+	rights = {All rights reserved},
+	issn = {1355-5502},
+	url = {https://doi.org/10.1093/jvcult/vcab009},
+	doi = {10.1093/jvcult/vcab009},
+	shorttitle = {Maps of a Nation?},
+	pages = {284--299},
+	number = {2},
+	journaltitle = {Journal of Victorian Culture},
+	author = {Hosseini, Kasra and {McDonough}, Katherine and van Strien, Daniel and Vane, Olivia and Wilson, Daniel C S},
+	urldate = {2021-05-19},
+	date = {2021-04-01},
+}
+```
+
+### Annotations and Outputs
+
+The annotations and output datasets collected here are related to experiments to identify the 'footprint' of rail infrastructure in the UK, a concept we call 'railspace'. We also created a dataset to identify buildings on the maps
+
+#### Annotation process
+
+
 ## Credits and re-use terms 
 
 ### MapReader outputs
@@ -347,7 +386,7 @@ MapReader can retrieve maps from NLS (National Library of Scotland) via webserve
 
 Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
 
-### Map Metadata
+### Map metadata
 
 We have provided some metadata files in on MapReader’s GitHub page (https://github.com/Living-with-machines/MapReader/tree/main/mapreader/persistent_data). For all these file, please note the re-use terms:
 
