@@ -4,7 +4,6 @@
 
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
 - Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7116801
-- Paper link
 - Contact: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk
 
 ### Dataset Summary
