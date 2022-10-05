@@ -3,7 +3,7 @@
 ## Dataset Description
 
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
-- Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7116801
+- Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7147906
 - Contact: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk
 
 ### Dataset Summary
@@ -16,7 +16,7 @@ Data shared here is derived from maps printed in nineteenth-century Britain by t
 
 ## Directory structure
 
-The gold standards and outputs are stored on [Zenodo](https://doi.org/10.5281/zenodo.7116801). It contains the following directories/files:
+The gold standards and outputs are stored on [Zenodo](https://doi.org/10.5281/zenodo.7147906). It contains the following directories/files:
 
 ```
 MapReader_Data_SIGSPATIAL_2022
