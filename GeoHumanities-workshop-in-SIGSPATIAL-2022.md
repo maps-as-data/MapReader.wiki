@@ -3,8 +3,9 @@
 ## Dataset Description
 
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
+- MapReader paper: Forthcoming
 - Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7147906
-- Contact: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk
+- Contacts: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk; Kasra Hosseini, The Alan Turing Institute, k.hosseinizad at gmail.com
 
 ### Dataset Summary
 
@@ -389,9 +390,9 @@ Details of our annotation process
 
 #### Who are the annotators?
 
-Members of the Living with Machines research team contributed early annotations during the development of the MapReader platform: NAMES
+Members of the Living with Machines research team contributed early annotations during the development of the MapReader platform: Ruth Ahnert, Kaspar Beelen, Mariona Coll-Ardanuy, Emma Griffin, Tim Hobson, Jon Lawrence, Giorgia Tolfo, Daniel van Strien, Olivia, Vane, Daniel C.S. Wilson
 
-Data shared here was annotated by Kasra Hosseini, Katherine McDonough, XXX?
+Data shared here was annotated by Kasra Hosseini and Katherine McDonough.
 
 ## Credits and re-use terms 
 
