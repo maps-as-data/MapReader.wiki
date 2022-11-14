@@ -3,7 +3,7 @@
 ## Dataset Description
 
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
-- MapReader paper: Forthcoming
+- MapReader paper: https://dl.acm.org/doi/10.1145/3557919.3565812
 - Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7147906
 - Contacts: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk; Kasra Hosseini, The Alan Turing Institute, k.hosseinizad at gmail.com
 
