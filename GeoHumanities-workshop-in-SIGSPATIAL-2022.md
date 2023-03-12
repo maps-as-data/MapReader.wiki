@@ -1,4 +1,6 @@
-# Gold standards and outputs
+# Gold standards and outputs: railspace and building data
+
+This dataset includes human- and machine-annotated data derived from NLS 2nd-edition Ordnance Survey maps of England, Wales, and Scotland. It was created by members of the Living with Machines digital history project (The Alan Turing Institute/British Library) while developing the MapReader computer vision pipeline. 
 
 ## Dataset Description
 
@@ -9,7 +11,9 @@
 
 ### Dataset Summary
 
-Here we share gold standard annotations and outputs from early experiments using MapReader. MapReader creates datasets for humanities research using historical map scans and metadata as inputs. 
+MapReader creates datasets for humanities research using historical map scans and their metadata as input. Here we share gold standard annotations and outputs from early experiments using MapReader. The unit of analysis is the 'patch', a region of the map sheet that is, in this dataset, defined as all the 100m x 100m squares making up the area of the map (not including white space outside the neatline, or map collar). 
+
+The expert-annotated gold standard includes ~62k patches. The total, machine-generated, inferred output created by MapReader includes ~30M patches.
 
 Using maps provided by the National Library of Scotland, these annotations and outputs reflect labeling tasks relevant to historical research on the [Living with Machines](https://livingwithmachines.ac.uk/) project.
 
@@ -17,7 +21,7 @@ Data shared here is derived from maps printed in nineteenth-century Britain by t
 
 ## Directory structure
 
-The gold standards and outputs are stored on [Zenodo](https://doi.org/10.5281/zenodo.7147906). It contains the following directories/files:
+The (manually-annotated) gold standards and (machine-generated) outputs are stored on [Zenodo](https://doi.org/10.5281/zenodo.7147906). It contains the following directories/files:
 
 ```
 MapReader_Data_SIGSPATIAL_2022
@@ -342,7 +346,7 @@ Mariona Coll Ardanuy, Kaspar Beelen, Jon Lawrence, Katherine McDonough, Federico
 }
 ```
 
-- `six_inch4paper.json`: similar to [metadata_OS_Six_Inch_GB_WFS_light.json](https://github.com/Living-with-machines/MapReader/blob/main/mapreader/persistent_data/metadata_OS_Six_Inch_GB_WFS_light.json) on MapReader's GitHub with some minor changes.
+- `six_inch4paper.json`: similar to [metadata_OS_Six_Inch_GB_WFS_light.json](https://github.com/Living-with-machines/MapReader/blob/main/mapreader/persistent_data/metadata_OS_Six_Inch_GB_WFS_light.json) on MapReader's GitHub repository with some minor changes. 
 
 ## Dataset Creation
 
@@ -378,11 +382,13 @@ Kasra Hosseini, Katherine McDonough, Daniel van Strien, Olivia Vane, Daniel C S 
 
 Data was accessed via the National Library of Scotland's Historical Maps API: https://maps.nls.uk/projects/subscription-api/
 
-The data shared here is derived from the six-inch to one mile sheets printed between 1888-1913: https://maps.nls.uk/projects/subscription-api/#gb6inch 
+The data shared here is derived from the six inch to one mile sheets printed between 1888-1913: https://maps.nls.uk/projects/subscription-api/#gb6inch 
 
 ### Annotations and Outputs
 
-The annotations and output datasets collected here are related to experiments to identify the 'footprint' of rail infrastructure in the UK, a concept we call 'railspace'. We also created a dataset to identify buildings on the maps.
+The annotations and output datasets collected here are related to experiments to identify:
+1. the 'footprint' of rail infrastructure in the UK, a concept we have called 'railspace', and 
+2. buildings on the maps.
 
 #### Annotation process
 
@@ -411,21 +417,21 @@ Members of the Living with Machines research team contributed early annotations 
 
 The files shared here (other than ```resources```) under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. 
 
-If you are interested in working with OS maps used to create these results, please also note the re-use terms of the original map images and metadata detailed below.
+If you are interested in working with OS maps from the NLS used to create these results, please also note the re-use terms of the original map images and metadata detailed below.
 
-### Digitized maps
+### Digitized NLS maps
 
-MapReader can retrieve maps from NLS (National Library of Scotland) via webservers. For all the digitized maps (retrieved or locally stored), please note the re-use terms:
+MapReader can retrieve maps from the NLS its tile server APIs. For these digitized maps (retrieved or locally stored), please note the re-use terms:
 
-Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
+Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) license. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
 
-### Map metadata
+### NLS map metadata
 
-We have provided some metadata files in on MapReader’s GitHub page (https://github.com/Living-with-machines/MapReader/tree/main/mapreader/persistent_data). For all these file, please note the re-use terms:
+On MapReader's Github repository (https://github.com/Living-with-machines/MapReader/tree/main/mapreader/persistent_data), we have provided metadata about OS maps that was shared with Living with Machines by the NLS. For all these files, please note the re-use terms:
 
-Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
+Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) license. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
 
 ## Acknowledgements
 
 This work was supported by Living with Machines (AHRC grant AH/S01179X/1) and The Alan Turing Institute (EPSRC grant EP/N510129/1). 
-Living with Machines, funded by the UK Research and Innovation (UKRI) Strategic Priority Fund, is a multidisciplinary collaboration delivered by the Arts and Humanities Research Council (AHRC), with The Alan Turing Institute, the British Library and the Universities of Cambridge, East Anglia, Exeter, and Queen Mary University of London.
+Living with Machines, funded by the UK Research and Innovation (UKRI) Strategic Priority Fund, is a multidisciplinary collaboration delivered by the Arts and Humanities Research Council (AHRC), with The Alan Turing Institute, the British Library and the Universities of Cambridge, East Anglia, Exeter, and Queen Mary University of London. The National Library of Scotland were key collaborators in enabling the development of MapReader.
