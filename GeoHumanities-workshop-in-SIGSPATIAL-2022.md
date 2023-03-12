@@ -7,6 +7,7 @@ This dataset includes human- and machine-annotated data derived from NLS 2nd-edi
 - MapReader’s GitHub: https://github.com/Living-with-machines/MapReader 
 - MapReader paper: https://dl.acm.org/doi/10.1145/3557919.3565812
 - Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7147906
+- Hugging Face link for same data: https://huggingface.co/datasets/Livingwithmachines/MapReader_Data_SIGSPATIAL_2022
 - Contacts: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk; Kasra Hosseini, The Alan Turing Institute, k.hosseinizad at gmail.com
 
 ### Dataset Summary
