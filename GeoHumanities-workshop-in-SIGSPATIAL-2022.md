@@ -93,7 +93,6 @@ The `annotations` directory is as follows:
 │   ├── train.csv
 │   └── valid.csv
 ```
-`maps` contains the 'parent' image of each sheet that is later sliced into patches (`slice_meters_100_100`).
 
 ### annotations/train.csv, valid.csv and test.csv
 
