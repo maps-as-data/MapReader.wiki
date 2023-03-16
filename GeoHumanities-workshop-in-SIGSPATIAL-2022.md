@@ -1,6 +1,6 @@
 # Gold standards and outputs: railspace and building data
 
-This dataset includes human- and machine-annotated data derived from NLS 2nd-edition Ordnance Survey maps of England, Wales, and Scotland. It was created by members of the Living with Machines digital history project (The Alan Turing Institute/British Library) while developing the MapReader computer vision pipeline. 
+This dataset includes human- and machine-annotated data derived from National Library of Scotland 2nd-edition Ordnance Survey maps of England, Wales, and Scotland. It was created by members of the Living with Machines digital history project (The Alan Turing Institute/British Library) while developing the MapReader computer vision pipeline. 
 
 ## Dataset Description
 
@@ -8,6 +8,7 @@ This dataset includes human- and machine-annotated data derived from NLS 2nd-edi
 - MapReader paper: https://dl.acm.org/doi/10.1145/3557919.3565812
 - Zenodo link for gold standards and outputs: https://doi.org/10.5281/zenodo.7147906
 - Hugging Face link for same data: https://huggingface.co/datasets/Livingwithmachines/MapReader_Data_SIGSPATIAL_2022
+- National Library of Scotland (NLS) Data Foundry link for same data: https://data.nls.uk/data/map-spatial-data/living-with-machines-railspace-building/
 - Contacts: Katherine McDonough, The Alan Turing Institute, kmcdonough at turing.ac.uk; Kasra Hosseini, The Alan Turing Institute, k.hosseinizad at gmail.com
 
 ### Dataset Summary
@@ -416,21 +417,21 @@ Members of the Living with Machines research team contributed early annotations 
 
 ### MapReader outputs
 
-The files shared here (other than ```resources```) under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) licence. 
+The files shared here (other than ```resources```) under a Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode) (CC-BY) licence. 
 
 If you are interested in working with OS maps from the NLS used to create these results, please also note the re-use terms of the original map images and metadata detailed below.
 
 ### Digitized NLS maps
 
-MapReader can retrieve maps from the NLS its tile server APIs. For these digitized maps (retrieved or locally stored), please note the re-use terms:
+MapReader can retrieve maps from NLS tile server APIs. For these digitized maps (retrieved or locally stored), please note the re-use terms:
 
-Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) license. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
+Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode) (CC-BY) license. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license. Learn more [here](https://maps.nls.uk/copyright.html#re-use).
 
 ### NLS map metadata
 
 On MapReader's Github repository (https://github.com/Living-with-machines/MapReader/tree/main/mapreader/persistent_data), we have provided metadata about OS maps that was shared with Living with Machines by the NLS. For all these files, please note the re-use terms:
 
-Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps for non-commercial purposes is permitted under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC-BY-NC-SA) license. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
+Use of the digitised maps for commercial purposes is currently restricted by contract. Use of these digitised maps is permitted under the Creative Commons Attribution 4.0 International Public License (https://creativecommons.org/licenses/by/4.0/legalcode) (CC-BY) license. Please refer to https://maps.nls.uk/copyright.html#exceptions-os for details on copyright and re-use license.
 
 ## Acknowledgements
 
